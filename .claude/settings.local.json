@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__zapier__gmail_create_draft_reply",
+      "mcp__zapier__gmail_find_email",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(cp:*)",
+      "Bash(export ANTHROPIC_API_KEY=\"\")",
+      "Bash(chmod:*)",
+      "Bash(./add_account.sh:*)",
+      "Bash(mv:*)",
+      "Bash(./stop_all_accounts.sh)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
